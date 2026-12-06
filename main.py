@@ -24,6 +24,7 @@ import sys
 # reached the household's final reserve - and the clerk's line
 # lands because the box outvaluing the ring is the joke that
 # hurts.
+# The $4 is set below what a gold ring's scrap metal would fetch today, so the punchline is the ring's collapse in value, not the shop's greed.
 FORECAST = (
     "In 2027, pawn shops pay $4 for a wedding ring, and the clerk "
     "says, 'Keep the box \u2014 the box is worth more.'"
